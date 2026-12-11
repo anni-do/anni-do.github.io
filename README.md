@@ -64,5 +64,19 @@ Sprites
 - Lvl 3: https://pixabay.com/music/video-games-fun-with-my-8-bit-game-301278/ (same as demo)
 - Lvl 4: https://pixabay.com/music/video-games-my-8-bit-hero-301280/
 
-- ### [Purr-petrators (Web Build)](https://mi-miika.itch.io/purr-petrators))
+### [Purr-petrators (Web Build)](https://mi-miika.itch.io/purr-petrators)
+
+**Contributions**
+
+* **3D/2D Art & Animation:** Designed, modeled, textured, and animated both 3D and 2D game assets and environment elements.
+
+* **Level Progression & Save System:** Implemented persistent level progression which includes level unlocks and saved player progress across play sessions.
+
+* **UI:** Designed & developed UI for the main, level selection, and pause menus, along side tutorial and dialogue UI.
+
+* **Event-Driven Tutorial System:** Implemented tutorial prompts and progression using an event-based system that responds to player action.
+
+* **Scene Transitions & Cutscene Integration:** Implemented the scene transition system with fade effects and animated cutscenes
+
+**Tech**: Unity, C#, Krita, Blender, Procreate
 
